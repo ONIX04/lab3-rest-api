@@ -1,0 +1,11 @@
+### Створити нове завдання
+POST http://localhost:8080/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Вивчити Spring Boot",
+  "completed": false
+}
+
+### Отримати всі завдання
+GET http://localhost:8080/api/tasks
